@@ -13,7 +13,7 @@ A simple product catalog web app built with **HTML**, **CSS (TailwindCSS)**, and
 
 - `index.html`: Main HTML file (contains buttons, search box, and product container)
 - `style.css` (optional): Custom styles (Tailwind mostly handles styling)
-- `script.js`: JavaScript logic for rendering and filtering products
+- `app.js`: JavaScript logic for rendering and filtering products
 
 ---
 
